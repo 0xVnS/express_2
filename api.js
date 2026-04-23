@@ -6,7 +6,8 @@ app.use(cors());
 app.get('/', (req, res) => {
     res.json({
         date: new Date().toLocaleString('pt-BR'),
-        status: 'API no Render funcionando!'
+        status: 'API no Render funcionando!',
+        message: 'Esta é uma resposta de teste para verificar se a API está funcionando corretamente.'
     });
 });
 
@@ -14,5 +15,4 @@ const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
     console.log(`Servidor rodando na porta ${PORT}`);
-    console.log(`Teste de texto alterado`);
 });
